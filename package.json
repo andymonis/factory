@@ -1,0 +1,19 @@
+{
+  "name": "factory",
+  "version": "0.1.0",
+  "description": "Lightweight local software factory: queue -> plan -> build -> validate -> review, with feedback loops",
+  "type": "module",
+  "bin": { "factory": "dist/cli.js" },
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "factory": "node src/cli.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
